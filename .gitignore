@@ -1,0 +1,14 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.csv
+*.zip
+*.arff
+*.xls
+*.docx
+README.txt
+*.zip
+*.arff
+*.xls
+*.docx
+README.txt
